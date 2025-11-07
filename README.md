@@ -8,7 +8,7 @@ CosmWasm template is used to build Voting Smart Contract in Rust to run inside a
 **Clone the voting smart contract repo.**
 
 ```
-$ git clone https://github.com/shaikrasheed99/cosmwasm-voting-smartcontract.git
+$ git clone https://github.com/devnova777/cosmwasm-voting-smartcontract.git
 $ cd cosmwasm-voting-smartcontract
 ```
 
